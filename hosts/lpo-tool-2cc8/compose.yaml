@@ -107,7 +107,7 @@ services:
       fleet:
         ipv4_address: 172.19.0.10
   tool-ffmpeg:
-    image: us-west1-docker.pkg.dev/naap-orchestrator/lpo-tool/tool-ffmpeg@sha256:885289bf2ba47fcb4a8ea7e4fe87f55c3a79c895128f539b82cdd83e68053ded
+    image: us-west1-docker.pkg.dev/naap-orchestrator/lpo-tool/tool-ffmpeg@sha256:2acfeecc1ed599c88d94dfdc0eebe5220c74ac70de04c56fec248513bedc44cc
     profiles:
     - media
     cap_drop:
